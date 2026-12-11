@@ -64,13 +64,27 @@
   <section id="v2">
     <div class="wrap">
       <h2>3. v2 &mdash; making it really work (2024)</h2>
-      <p>The next year I wanted the elevator to decide by itself. I used an Arduino board, a motion sensor, a stop button and three LEDs.</p>
+      <p>The next year I wanted the elevator to decide by itself. With an Arduino teacher's guidance, I built it with an Arduino Uno board, a sensor that detects whether someone is in front of it (an ultrasonic distance sensor), a stop button, a Bluetooth module and three LEDs.</p>
+      <div class="gallery">
+        <figure>
+          <img src="elevator-v2-top.jpg" alt="The v2 model seen from above: Arduino Uno board, breadboard, sensor, button, Bluetooth module and three LEDs" loading="lazy">
+          <figcaption>v2 from above: the Arduino Uno, the sensor, the stop button, the Bluetooth module and three signal lights.</figcaption>
+        </figure>
+        <figure>
+          <img src="elevator-v2-sensor.jpg" alt="Close-up of the sensor with a figurine standing in front of it" loading="lazy">
+          <figcaption>The sensor (the two silver circles) and a figurine standing in front of it.</figcaption>
+        </figure>
+        <figure>
+          <img src="elevator-v2-labels.jpg" alt="Side view of the model with handwritten labels on the three lights" loading="lazy">
+          <figcaption>The labels on the model: Red = PASS signal, Yellow = ON signal, Blue = STOP signal.</figcaption>
+        </figure>
+      </div>
       <div class="grid2">
         <div class="panel">
           <h4 style="margin-top:0">How it works</h4>
           <ol class="steps">
             <li>Someone presses the stop button on a floor &rarr; the <strong>yellow</strong> light turns on.</li>
-            <li>A motion sensor on the ceiling in front of that floor's elevator door checks for a person.</li>
+            <li>A sensor in front of that floor's elevator door checks whether someone is there.</li>
             <li>As the elevator approaches, the controller reads the sensor.</li>
             <li>Person detected &rarr; <strong>blue</strong> light &rarr; the elevator <strong>stops</strong>.</li>
             <li>No one detected &rarr; <strong>red</strong> light &rarr; the elevator <strong>passes</strong>.</li>
@@ -93,7 +107,7 @@
     <div class="wrap">
       <h2>4. What was hard</h2>
       <p>I had never coded before. I bought an Arduino kit at a tool shop and struggled just to understand how it worked.</p>
-      <p>In the end I went to an Arduino teacher and learned how the board works and how to wire it. After that, it finally worked. Having an idea is the easy part &mdash; making it work takes patience, help, and a lot of starting over.</p>
+      <p>In the end I went to an Arduino teacher. I learned how the board works and how to wire it, and I wrote the code by following the teacher's guidance. After that, it finally worked. Having an idea is the easy part &mdash; making it work takes patience, help, and a lot of starting over.</p>
     </div>
   </section>
 

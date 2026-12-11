@@ -103,6 +103,10 @@ h2 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.01em; }
 .next p { margin: 0; }
 
 /* 상세 페이지 */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0 22px; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); display: block; }
+.gallery figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
 .back { display: inline-block; margin: 24px 0 0; font-size: 15px; text-decoration: none; }
 .detail h2 { margin-top: 0; }
 .detail p { max-width: 720px; }
@@ -126,6 +130,7 @@ footer p { margin: 0 0 4px; max-width: 720px; }
   header.hero { padding: 40px 0 28px; }
   .grid2 { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr; }
   nav .hide-sm { display: none; }
 }
 @media (min-width: 721px) and (max-width: 900px) {
