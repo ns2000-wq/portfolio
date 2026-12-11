@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ghost-Free Elevator — Hoyoon N.</title>
+  <meta name="description" content="The full story of the Ghost-Free Elevator: from a 6th-grade concept model to a working Arduino version.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="index.html">Hoyoon N.</a>
+    <a href="#v1">v1</a>
+    <a href="#v2">v2</a>
+    <a class="hide-sm" href="#hard">What was hard</a>
+    <a class="hide-sm" href="#next">Next</a>
+    <a class="lang" href="elevator-ko.html" lang="ko">한국어</a>
+  </div>
+</nav>
+
+<main id="top" class="detail">
+  <header class="hero">
+    <div class="wrap">
+      <a class="back" href="index.html#project">&larr; Back to portfolio</a>
+      <h1>🛗 Ghost-Free Elevator</h1>
+      <p class="tagline">The full story &mdash; from a doll and a light bulb to a working Arduino model.</p>
+      <p>An elevator that stops at a floor only when someone is really waiting there, and passes by when the floor is empty.</p>
+      <div class="buttons" style="margin-top:18px">
+        <a class="btn primary" href="https://youtu.be/_DTv-Z6ttsw" target="_blank" rel="noopener">&#9654; Watch v2 demo</a>
+        <a class="btn ghost" href="https://youtube.com/shorts/XuUL18aT7E4" target="_blank" rel="noopener">&#9654; Watch v1 (6th grade)</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="problem">
+    <div class="wrap">
+      <h2>1. The problem</h2>
+      <p>On busy school mornings I was always in a hurry, but the elevator in my building kept stopping at floor after floor where nobody got on. My dad joked that a ghost must be riding it.</p>
+      <p>That made me wonder: even if a floor's button is pressed, <strong>could the elevator check whether a real person is waiting, and skip the floor if no one is?</strong> It would save time for everyone inside &mdash; and electricity too.</p>
+    </div>
+  </section>
+
+  <section id="v1">
+    <div class="wrap">
+      <h2>2. v1 &mdash; the concept model (2023, 6th grade)</h2>
+      <p>My first version did not have any code. I built a three-floor model with a yellow elevator car. When I put a doll (my &ldquo;passenger&rdquo;) on a floor, a light on that floor turned on &mdash; meaning <em>someone is waiting, so the elevator should stop here</em>.</p>
+      <p>I entered this idea in the district student science &amp; invention fair. It showed the idea, but it didn't really work yet: the plan said it was &ldquo;to be built with Arduino.&rdquo;</p>
+      <div class="v1-photos" style="max-width:560px">
+        <figure>
+          <img src="elevator-v1-light-on.jpg" alt="First model: a toy elephant waits on a floor and the ceiling light is on" loading="lazy">
+          <figcaption>A &ldquo;passenger&rdquo; is waiting &rarr; the light turns on &rarr; stop.</figcaption>
+        </figure>
+        <figure>
+          <img src="elevator-v1-model.jpg" alt="The three-floor elevator model with a yellow elevator car in the shaft" loading="lazy">
+          <figcaption>The three-floor model and the yellow elevator car.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="v2">
+    <div class="wrap">
+      <h2>3. v2 &mdash; making it really work (2024)</h2>
+      <p>The next year I wanted the elevator to decide by itself. I used an Arduino board, a motion sensor, a stop button and three LEDs.</p>
+      <div class="grid2">
+        <div class="panel">
+          <h4 style="margin-top:0">How it works</h4>
+          <ol class="steps">
+            <li>Someone presses the stop button on a floor &rarr; the <strong>yellow</strong> light turns on.</li>
+            <li>A motion sensor on the ceiling in front of that floor's elevator door checks for a person.</li>
+            <li>As the elevator approaches, the controller reads the sensor.</li>
+            <li>Person detected &rarr; <strong>blue</strong> light &rarr; the elevator <strong>stops</strong>.</li>
+            <li>No one detected &rarr; <strong>red</strong> light &rarr; the elevator <strong>passes</strong>.</li>
+          </ol>
+        </div>
+        <div class="diagram">
+          <img src="https://raw.githubusercontent.com/ns2000-wq/ghost-free-elevator/main/state-diagram.svg" alt="State diagram: yellow = floor requested, blue = person detected, stop; red = no one, pass">
+        </div>
+      </div>
+      <table class="leds">
+        <tr><th>Light</th><th>Meaning</th><th>Elevator</th></tr>
+        <tr><td><span class="dot y"></span>Yellow</td><td>The stop button on this floor was pressed</td><td>Waiting to decide</td></tr>
+        <tr><td><span class="dot b"></span>Blue</td><td>The sensor sees a person</td><td>Stop</td></tr>
+        <tr><td><span class="dot r"></span>Red</td><td>No one is there</td><td>Pass</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="hard">
+    <div class="wrap">
+      <h2>4. What was hard</h2>
+      <p>I had never coded before. I bought an Arduino kit at a tool shop and struggled just to understand how it worked.</p>
+      <p>In the end I went to an Arduino teacher and learned how the board works and how to wire it. After that, it finally worked. Having an idea is the easy part &mdash; making it work takes patience, help, and a lot of starting over.</p>
+    </div>
+  </section>
+
+  <section id="new">
+    <div class="wrap">
+      <h2>5. Was the idea new?</h2>
+      <p>Before entering the 2024 fair, I searched three official Korean databases to see if anyone had already done this:</p>
+      <ul>
+        <li>Korea Patent Information Service (KIPRIS) &mdash; no match</li>
+        <li>National Science Museum &mdash; no match</li>
+        <li>Seoul Science Education Center &mdash; no match</li>
+      </ul>
+      <p class="note">My original one-page submission (in Korean) is on GitHub, with an English translation.</p>
+      <div class="buttons"><a class="btn ghost" href="https://github.com/ns2000-wq/ghost-free-elevator/blob/main/original-submission.md" target="_blank" rel="noopener">See the original submission</a></div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="wrap">
+      <h2>6. Results</h2>
+      <ol class="timeline">
+        <li><span class="when">2023</span>v1 entered in the district student science &amp; invention fair.</li>
+        <li><span class="when">Apr 2024</span>v2 &mdash; <strong>Silver prize</strong> at the same fair.</li>
+        <li><span class="when">May 2024</span><strong>Gold prize</strong> (1st of 9 teams), school invention contest.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="next">
+    <div class="wrap">
+      <h2>7. What's next</h2>
+      <!-- [호윤 과제 후 추가] 센서 실험 결과 · 읽은 자료(특허·논문)와 내 아이디어 비교 -->
+      <p>This project is where I learned that I like turning everyday annoyances into systems. Next, I want to bring the same idea to <strong>drones and AI</strong>.</p>
+      <a class="back" href="index.html#project">&larr; Back to portfolio</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>The projects, photos and videos here are my own work. I made this site with help from AI tools &mdash; learning to build with AI is part of what I want to do next.</p>
+    <p>Hoyoon N. &middot; 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
