@@ -26,8 +26,8 @@
     <div class="wrap">
       <a class="back" href="index.html#project">&larr; Back to portfolio</a>
       <h1>🛗 Ghost-Free Elevator</h1>
-      <p class="tagline">The full story &mdash; from a doll and a light bulb to a working Arduino model.</p>
-      <p>An elevator that stops at a floor only when someone is really waiting there, and passes by when the floor is empty.</p>
+      <p class="tagline">The full story: from a doll and a light bulb to a working Arduino model.</p>
+      <p>This elevator stops at a floor only when someone is waiting there. If nobody is there, it passes.</p>
       <div class="buttons" style="margin-top:18px">
         <a class="btn primary" href="https://youtu.be/_DTv-Z6ttsw" target="_blank" rel="noopener">&#9654; Watch v2 demo</a>
         <a class="btn ghost" href="https://youtube.com/shorts/XuUL18aT7E4" target="_blank" rel="noopener">&#9654; Watch v1 (6th grade)</a>
@@ -38,16 +38,16 @@
   <section id="problem">
     <div class="wrap">
       <h2>1. The problem</h2>
-      <p>On busy school mornings I was always in a hurry, but the elevator in my building kept stopping at floor after floor where nobody got on. My dad joked that a ghost must be riding it.</p>
-      <p>That made me wonder: even if a floor's button is pressed, <strong>could the elevator check whether a real person is waiting, and skip the floor if no one is?</strong> It would save time for everyone inside &mdash; and electricity too.</p>
+      <p>On school mornings I was always in a hurry. But the elevator in my building stopped at many floors where nobody got on. My dad joked that a ghost was riding it.</p>
+      <p>So I had a question. Even if someone pressed the button, <strong>can the elevator check if a person is really waiting, and skip the floor if nobody is there?</strong> This would save time and electricity.</p>
     </div>
   </section>
 
   <section id="v1">
     <div class="wrap">
-      <h2>2. v1 &mdash; the concept model (2023, 6th grade)</h2>
-      <p>My first version did not have any code. I built a three-floor model with a yellow elevator car. When I put a doll (my &ldquo;passenger&rdquo;) on a floor, a light on that floor turned on &mdash; meaning <em>someone is waiting, so the elevator should stop here</em>.</p>
-      <p>I entered this idea in the district student science &amp; invention fair. It showed the idea, but it didn't really work yet: the plan said it was &ldquo;to be built with Arduino.&rdquo;</p>
+      <h2>2. v1: the first model (2023, 6th grade)</h2>
+      <p>My first model had no code. I built a three-floor model with a yellow elevator car. When I put a doll (my &ldquo;passenger&rdquo;) on a floor, the light on that floor turned on. It means <em>someone is waiting, so the elevator should stop here</em>.</p>
+      <p>I entered this idea in the district student science &amp; invention fair. The model showed my idea, but it did not really work yet. In my plan, I wrote that I would build it with Arduino.</p>
       <div class="v1-photos" style="max-width:560px">
         <figure>
           <img src="elevator-v1-light-on.jpg" alt="First model: a toy elephant waits on a floor and the ceiling light is on" loading="lazy">
@@ -63,8 +63,8 @@
 
   <section id="v2">
     <div class="wrap">
-      <h2>3. v2 &mdash; making it really work (2024)</h2>
-      <p>The next year I wanted the elevator to decide by itself. With an Arduino teacher's guidance, I built it with an Arduino Uno board, a sensor that detects whether someone is in front of it (an ultrasonic distance sensor), a stop button, a Bluetooth module and three LEDs.</p>
+      <h2>3. v2: making it really work (2024)</h2>
+      <p>The next year, I wanted the elevator to decide by itself. With an Arduino teacher's help, I built it with an Arduino Uno board, an ultrasonic distance sensor, a stop button, a Bluetooth module and three LEDs. The sensor checks if someone is in front of it.</p>
       <div class="gallery">
         <figure>
           <img src="elevator-v2-top.jpg" alt="The v2 model seen from above: Arduino Uno board, breadboard, sensor, button, Bluetooth module and three LEDs" loading="lazy">
@@ -84,8 +84,8 @@
           <h4 style="margin-top:0">How it works</h4>
           <ol class="steps">
             <li>Someone presses the stop button on a floor &rarr; the <strong>yellow</strong> light turns on.</li>
-            <li>A sensor in front of that floor's elevator door checks whether someone is there.</li>
-            <li>As the elevator approaches, the controller reads the sensor.</li>
+            <li>A sensor in front of the elevator door on that floor checks if someone is there.</li>
+            <li>When the elevator comes near, the Arduino reads the sensor.</li>
             <li>Person detected &rarr; <strong>blue</strong> light &rarr; the elevator <strong>stops</strong>.</li>
             <li>No one detected &rarr; <strong>red</strong> light &rarr; the elevator <strong>passes</strong>.</li>
           </ol>
@@ -106,21 +106,21 @@
   <section id="hard">
     <div class="wrap">
       <h2>4. What was hard</h2>
-      <p>I had never coded before. I bought an Arduino kit at a tool shop and struggled just to understand how it worked.</p>
-      <p>In the end I went to an Arduino teacher. I learned how the board works and how to wire it, and I wrote the code by following the teacher's guidance. After that, it finally worked. Having an idea is the easy part &mdash; making it work takes patience, help, and a lot of starting over.</p>
+      <p>I had never coded before. I bought an Arduino kit at a tool shop, but I could not understand how it worked.</p>
+      <p>So I went to an Arduino teacher. I learned how the board works and how to connect the wires. I wrote the code by following my teacher. After that, it finally worked. Having an idea was easy. Making it work was hard. I needed help, and I had to start over many times.</p>
     </div>
   </section>
 
   <section id="new">
     <div class="wrap">
       <h2>5. Was the idea new?</h2>
-      <p>Before entering the 2024 fair, I searched three official Korean databases to see if anyone had already done this:</p>
+      <p>Before the 2024 fair, I searched three official Korean databases. I wanted to know if someone had already made this:</p>
       <ul>
-        <li>Korea Patent Information Service (KIPRIS) &mdash; no match</li>
-        <li>National Science Museum &mdash; no match</li>
-        <li>Seoul Science Education Center &mdash; no match</li>
+        <li>Korea Patent Information Service (KIPRIS): no match</li>
+        <li>National Science Museum: no match</li>
+        <li>Seoul Science Education Center: no match</li>
       </ul>
-      <p>Later, in 2026, I found out that a US patent on the same problem already existed. I write about it in <a href="#compare">section 7</a>.</p>
+      <p>Later, in 2026, I learned that there was already a US patent about the same problem. I wrote about it in <a href="#compare">section 7</a>.</p>
       <p class="note">My original one-page submission (in Korean) is on GitHub, with an English translation.</p>
       <div class="buttons"><a class="btn ghost" href="https://github.com/ns2000-wq/ghost-free-elevator/blob/main/original-submission.md" target="_blank" rel="noopener">See the original submission</a></div>
     </div>
@@ -131,8 +131,8 @@
       <h2>6. Results</h2>
       <ol class="timeline">
         <li><span class="when">2023</span>v1 entered in the district student science &amp; invention fair.</li>
-        <li><span class="when">Apr 2024</span>v2 &mdash; <strong>Silver prize</strong> at the same fair.</li>
-        <li><span class="when">May 2024</span><strong>Gold prize</strong> (1st of 9 teams), school invention contest.</li>
+        <li><span class="when">Apr 2024</span>v2 won the <strong>silver prize</strong> at the same fair.</li>
+        <li><span class="when">May 2024</span><strong>Gold prize</strong> (1st of 9 entries) at my school's invention contest.</li>
       </ol>
     </div>
   </section>
@@ -140,21 +140,21 @@
   <section id="compare">
     <div class="wrap">
       <h2>7. Comparing my project with other work</h2>
-      <p>A teacher advised me to look at related patents and papers. So I read about one patent and one research paper on the same kind of problem, and compared them with my model.</p>
+      <p>A teacher told me to look for patents and papers about my idea. So I read about one patent and one research paper, and I compared them with my model.</p>
 
       <h4>A weak point of my model</h4>
       <p>One weak point of my elevator is that if there are many objects in front of the sensor, it might not detect a person correctly. To fix this, I could use two kinds of sensors, ultrasonic and LiDAR, to double-check.</p>
 
       <h4>The Otis patent</h4>
-      <p class="note">Otis, an elevator company, filed this patent in the US in 2019, and it was granted in 2022. When someone calls an elevator and then leaves, sensors check the lobby, and the call is cancelled if nobody is there.</p>
-      <p>Both my elevator and the Otis patent use sensors to check whether a person is there. The patent uses heat and motion sensors, but my model uses one ultrasonic sensor. I think my way can be built much more cheaply.</p>
+      <p class="note">Otis, an elevator company, applied for this patent in the US in 2019 and got it in 2022. When someone calls an elevator and then leaves, sensors check the lobby, and the call is cancelled if nobody is there.</p>
+      <p>Both my elevator and the Otis patent use sensors to check whether a person is there. The patent uses heat and motion sensors, but my model uses one ultrasonic sensor. I think my way is much cheaper to build.</p>
 
       <h4>A research paper that counts people with AI</h4>
       <p class="note">Researchers at a university in Taiwan put a small computer and a camera on each floor of a four-floor building. AI counts the people waiting on each floor and inside the elevator, and screens show the numbers. The system does not control the elevator.</p>
-      <p>This study uses AI cameras to count people. Its good point is that it does not just check whether someone is there. It counts how many people are waiting, so an elevator could move more efficiently. Its weak point is accuracy. The average accuracy was 85%, so the count is still wrong fairly often. However good the idea is, that is a bit unreliable.</p>
+      <p>This study uses AI cameras to count people. Its good point is that it does not just check whether someone is there. It counts how many people are waiting, so an elevator could move better. Its weak point is accuracy. The average accuracy was 85%, so the count is still wrong quite often. The idea is good, but it is not reliable enough.</p>
 
       <h4>What I think now</h4>
-      <p>When I found out about the patent, I felt a little disappointed at first. But to be honest, I was also proud that a big elevator company had the same idea and tried to solve the same problem. It showed that I was on the right track, but it also showed that my idea was a bit common.</p>
+      <p>When I found out about the patent, I was a little sad at first. But honestly, I was also proud, because a big elevator company had the same idea and tried to solve the same problem. It showed that I was on the right track, but it also showed that my idea was a bit common.</p>
       <p>Next time, I will search not only in Korea but all over the world, including the US. If I find the same idea, I will try to change mine in a unique way.</p>
 
       <p class="note">Sources (I read Korean summaries made with help from AI tools, not the full English originals):</p>
@@ -168,7 +168,7 @@
   <section id="next">
     <div class="wrap">
       <h2>8. What's next</h2>
-      <p>This project is where I learned that I like turning everyday annoyances into systems. Next, I want to bring the same idea to <strong>drones and AI</strong>.</p>
+      <p>In this project, I learned that I like fixing small everyday problems by building things. Next, I want to try this with <strong>drones and AI</strong>.</p>
       <a class="back" href="index.html#project">&larr; Back to portfolio</a>
     </div>
   </section>
@@ -176,7 +176,7 @@
 
 <footer>
   <div class="wrap">
-    <p>The projects, photos and videos here are my own work. I made this site with help from AI tools &mdash; learning to build with AI is part of what I want to do next.</p>
+    <p>The projects, photos and videos here are my own. I made this site with help from AI tools. I want to learn more about building things with AI.</p>
     <p>Hoyoon N. &middot; 2026</p>
   </div>
 </footer>
