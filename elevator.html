@@ -120,6 +120,7 @@
         <li>National Science Museum &mdash; no match</li>
         <li>Seoul Science Education Center &mdash; no match</li>
       </ul>
+      <p>Later, in 2026, I found out that a US patent on the same problem already existed. I write about it in <a href="#compare">section 7</a>.</p>
       <p class="note">My original one-page submission (in Korean) is on GitHub, with an English translation.</p>
       <div class="buttons"><a class="btn ghost" href="https://github.com/ns2000-wq/ghost-free-elevator/blob/main/original-submission.md" target="_blank" rel="noopener">See the original submission</a></div>
     </div>
@@ -136,10 +137,37 @@
     </div>
   </section>
 
+  <section id="compare">
+    <div class="wrap">
+      <h2>7. Comparing my project with other work</h2>
+      <p>A teacher advised me to look at related patents and papers. So I read about one patent and one research paper on the same kind of problem, and compared them with my model.</p>
+
+      <h4>A weak point of my model</h4>
+      <p>One weak point of my elevator is that if there are many objects in front of the sensor, it might not detect a person correctly. To fix this, I could use two kinds of sensors, ultrasonic and LiDAR, to double-check.</p>
+
+      <h4>The Otis patent</h4>
+      <p class="note">Otis, an elevator company, filed this patent in the US in 2019, and it was granted in 2022. When someone calls an elevator and then leaves, sensors check the lobby, and the call is cancelled if nobody is there.</p>
+      <p>Both my elevator and the Otis patent use sensors to check whether a person is there. The patent uses heat and motion sensors, but my model uses one ultrasonic sensor. I think my way can be built much more cheaply.</p>
+
+      <h4>A research paper that counts people with AI</h4>
+      <p class="note">Researchers at a university in Taiwan put a small computer and a camera on each floor of a four-floor building. AI counts the people waiting on each floor and inside the elevator, and screens show the numbers. The system does not control the elevator.</p>
+      <p>This study uses AI cameras to count people. Its good point is that it does not just check whether someone is there. It counts how many people are waiting, so an elevator could move more efficiently. Its weak point is accuracy. The average accuracy was 85%, so the count is still wrong fairly often. However good the idea is, that is a bit unreliable.</p>
+
+      <h4>What I think now</h4>
+      <p>When I found out about the patent, I felt a little disappointed at first. But to be honest, I was also proud that a big elevator company had the same idea and tried to solve the same problem. It showed that I was on the right track, but it also showed that my idea was a bit common.</p>
+      <p>Next time, I will search not only in Korea but all over the world, including the US. If I find the same idea, I will try to change mine in a unique way.</p>
+
+      <p class="note">Sources (I read Korean summaries made with help from AI tools, not the full English originals):</p>
+      <ul class="note">
+        <li>Otis Elevator Company, &ldquo;System for monitoring lobby activity to determine whether to cancel elevator service,&rdquo; US Patent 11,511,964 B2, granted November 29, 2022. <a href="https://patents.google.com/patent/US11511964" target="_blank" rel="noopener">Google Patents</a></li>
+        <li>T.-C. Shen and E. T.-H. Chu, &ldquo;Edge-Computing-Based People-Counting System for Elevators Using MobileNet&ndash;Single-Stage Object Detection,&rdquo; <em>Future Internet</em> 15(10), 337, 2023. <a href="https://www.mdpi.com/1999-5903/15/10/337" target="_blank" rel="noopener">MDPI</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="next">
     <div class="wrap">
-      <h2>7. What's next</h2>
-      <!-- [호윤 과제 후 추가] 센서 실험 결과 · 읽은 자료(특허·논문)와 내 아이디어 비교 -->
+      <h2>8. What's next</h2>
       <p>This project is where I learned that I like turning everyday annoyances into systems. Next, I want to bring the same idea to <strong>drones and AI</strong>.</p>
       <a class="back" href="index.html#project">&larr; Back to portfolio</a>
     </div>

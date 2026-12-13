@@ -120,6 +120,7 @@
         <li>국립중앙과학관 &mdash; 일치하는 것 없음</li>
         <li>서울시교육청 과학전시관 &mdash; 일치하는 것 없음</li>
       </ul>
+      <p>나중에(2026년) 같은 문제를 다룬 미국 특허가 이미 있었다는 것을 알게 됐습니다. 이 이야기는 <a href="#compare">7번</a>에 적었습니다.</p>
       <p class="note">대회에 낸 한 장짜리 작품 요약서(한국어 원본)는 GitHub에 영어 번역과 함께 있습니다.</p>
       <div class="buttons"><a class="btn ghost" href="https://github.com/ns2000-wq/ghost-free-elevator/blob/main/original-submission.md" target="_blank" rel="noopener">원본 제출서 보기</a></div>
     </div>
@@ -136,10 +137,37 @@
     </div>
   </section>
 
+  <section id="compare">
+    <div class="wrap">
+      <h2>7. 내 작품을 다른 자료와 비교해 보니</h2>
+      <p>선생님께서 관련 특허와 논문을 찾아보라고 하셨습니다. 그래서 같은 종류의 문제를 다룬 특허 하나와 논문 하나를 읽고 제 모형과 비교해 봤습니다.</p>
+
+      <h4>내 모형의 약점</h4>
+      <p>제 엘리베이터의 약점은 센서 앞에 사물이 많으면 사람을 제대로 인식하지 못할 수 있다는 점입니다. 이를 고치려면 초음파 센서와 라이다(LiDAR) 센서 두 가지를 함께 써서 한 번 더 확인하는 방법이 있습니다.</p>
+
+      <h4>Otis 특허</h4>
+      <p class="note">엘리베이터 회사 Otis가 2019년 미국에 신청해 2022년에 등록된 특허입니다. 누군가 엘리베이터를 불러 놓고 가 버리면, 센서로 타는 곳(로비)을 살펴 아무도 없을 때 그 호출을 취소합니다.</p>
+      <p>제 작품과 Otis 특허는 둘 다 사람이 있는지 없는지를 판단하려고 센서를 씁니다. 특허는 열 센서와 움직임 센서를 쓰지만 제 모형은 초음파 센서 하나를 씁니다. 그래서 제 방식이 훨씬 저렴하게 만들 수 있다고 생각합니다.</p>
+
+      <h4>AI로 사람 수를 세는 논문</h4>
+      <p class="note">대만의 한 대학 연구자들이 4층 건물의 층마다 작은 컴퓨터와 카메라를 달았습니다. AI가 각 층에서 기다리는 사람과 엘리베이터 안의 사람 수를 세고, 화면에 그 숫자를 보여 줍니다. 이 시스템은 엘리베이터를 직접 움직이지는 않습니다.</p>
+      <p>이 연구는 AI 카메라로 사람 수를 셉니다. 좋은 점은 제 센서처럼 있는지 없는지만 확인하는 것이 아니라 몇 명인지까지 확인한다는 것입니다. 그러면 엘리베이터가 더 효율적으로 움직일 수 있습니다. 약점은 정확도입니다. 평균 정확도가 85%라서 아직 틀리는 경우가 적지 않습니다. 아이디어가 아무리 좋아도 조금 허술합니다.</p>
+
+      <h4>지금 드는 생각</h4>
+      <p>이 특허를 알았을 때 한편으로는 아쉬웠습니다. 하지만 큰 엘리베이터 회사도 저와 같은 생각을 하고 같은 문제를 풀려고 했다는 것이 솔직히 뿌듯했습니다. 제 아이디어가 좋은 방향으로 가고 있었다는 뜻이면서, 조금 흔한 생각이었다는 뜻이기도 합니다.</p>
+      <p>다음에는 한국뿐 아니라 미국 등 전 세계의 자료를 찾아보고, 같은 아이디어가 나오면 제 것을 독특하게 바꿔 보겠습니다.</p>
+
+      <p class="note">출처 (영어 원문 전체가 아니라, AI 도구의 도움으로 만든 한국어 요약을 읽었습니다):</p>
+      <ul class="note">
+        <li>Otis Elevator Company, &ldquo;System for monitoring lobby activity to determine whether to cancel elevator service,&rdquo; 미국 특허 11,511,964 B2, 2022년 11월 29일 등록. <a href="https://patents.google.com/patent/US11511964" target="_blank" rel="noopener">Google Patents</a></li>
+        <li>T.-C. Shen, E. T.-H. Chu, &ldquo;Edge-Computing-Based People-Counting System for Elevators Using MobileNet&ndash;Single-Stage Object Detection,&rdquo; <em>Future Internet</em> 15(10), 337, 2023. <a href="https://www.mdpi.com/1999-5903/15/10/337" target="_blank" rel="noopener">MDPI</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="next">
     <div class="wrap">
-      <h2>7. 다음 목표</h2>
-      <!-- [호윤 과제 후 추가] 센서 실험 결과 · 읽은 자료(특허·논문)와 내 아이디어 비교 -->
+      <h2>8. 다음 목표</h2>
       <p>이 프로젝트를 하며 일상의 불편을 시스템으로 바꾸는 걸 좋아한다는 걸 알게 됐습니다. 다음에는 같은 생각을 <strong>드론과 AI</strong>로 이어 가고 싶습니다.</p>
       <a class="back" href="ko.html#project">&larr; 포트폴리오로 돌아가기</a>
     </div>
